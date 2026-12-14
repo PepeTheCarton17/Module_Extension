@@ -4,7 +4,7 @@ Optional URL resolver extension for
 [ExtYomi Preview](https://github.com/PepeTheCarton17/ExtYomi_Extension_Player-Preview).
 
 [Add repository](https://intradeus.github.io/http-protocol-redirector/?r=aniyomi://add-repo?url=https://raw.githubusercontent.com/PepeTheCarton17/Module_Extension/main) ·
-[Download APK](https://github.com/PepeTheCarton17/Module_Extension/raw/main/apk/url-module-14.1.2.apk) ·
+[Download APK](https://github.com/PepeTheCarton17/Module_Extension/raw/main/apk/url-module-14.1.3.apk) ·
 [Source](https://github.com/PepeTheCarton17/ExtYomi_Extension_Player-Preview/tree/main/resolver)
 
 ## What is this?
@@ -14,7 +14,7 @@ resolves page links with **yt-dlp** and returns a playable media URL to ExtYomi.
 site-specific extractor and contains no per-site rules.
 
 - Package: `com.pepethecarton17.extyomi.resolver`
-- Version: `14.1.2` (extension lib 14)
+- Version: `14.1.3` (extension lib 14)
 - Runtime: yt-dlp + Python (no FFmpeg binary bundled)
 - ExtYomi stays Apache-2.0; this extension is GPL-3.0.
 
@@ -33,7 +33,7 @@ the extension service when the installed binary is missing or older than 30 days
 ## Manual download
 
 The universal APK is available at
-[`apk/url-module-14.1.2.apk`](./apk/url-module-14.1.2.apk). It is signed with the ExtYomi
+[`apk/url-module-14.1.3.apk`](./apk/url-module-14.1.3.apk). It is signed with the ExtYomi
 Preview key; the matching fingerprint is in [`repo.json`](./repo.json).
 
 ## Source
