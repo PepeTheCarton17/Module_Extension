@@ -1,0 +1,3 @@
+# Android APKs must never be line-ending normalized.
+*.apk binary
+*.aab binary

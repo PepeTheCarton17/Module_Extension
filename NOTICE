@@ -1,0 +1,20 @@
+URL Module (ExtYomi Resolver)
+Copyright (C) 2026 PepeTheCarton17
+
+This extension is free software: you can redistribute it and/or modify it under the terms of
+the GNU General Public License as published by the Free Software Foundation, version 3 of the
+License.
+
+This extension is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY;
+without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See
+the GNU General Public License for more details.
+
+The full license text is in LICENSE.
+
+Third-party components used by the extension APK:
+
+- yt-dlp - Unlicense - https://github.com/yt-dlp/yt-dlp
+- youtubedl-android - GPL-3.0 - https://github.com/yausername/youtubedl-android
+- Python - PSF-2.0 - https://www.python.org/
+
+No FFmpeg binary is bundled.
