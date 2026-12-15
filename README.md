@@ -4,7 +4,7 @@ Optional URL resolver extension for
 [ExtYomi Preview](https://github.com/PepeTheCarton17/ExtYomi_Extension_Player-Preview).
 
 [Add repository](https://intradeus.github.io/http-protocol-redirector/?r=aniyomi://add-repo?url=https://raw.githubusercontent.com/PepeTheCarton17/Module_Extension/main) ·
-[Download APK](https://github.com/PepeTheCarton17/Module_Extension/raw/main/apk/url-module-14.1.5.apk) ·
+[Download APK](https://github.com/PepeTheCarton17/Module_Extension/raw/main/apk/url-module-14.1.6.apk) ·
 [Source](https://github.com/PepeTheCarton17/ExtYomi_Extension_Player-Preview/tree/main/resolver)
 
 ## What is this?
@@ -14,7 +14,7 @@ resolves page links with **yt-dlp** and returns a playable media URL to ExtYomi.
 site-specific extractor and contains no per-site rules.
 
 - Package: `com.pepethecarton17.extyomi.resolver`
-- Version: `14.1.5` (extension lib 14)
+- Version: `14.1.6` (extension lib 14)
 - Runtime: yt-dlp + Python (no FFmpeg binary bundled)
 - ExtYomi stays Apache-2.0; this extension is GPL-3.0.
 
@@ -26,16 +26,16 @@ In ExtYomi: **Browse → Extensions → Repositories → Add** and paste:
 https://raw.githubusercontent.com/PepeTheCarton17/Module_Extension/main
 ```
 
-Then install **URL Module** from the Extensions list. ExtYomi does not request the
-"install unknown apps" permission: if Shizuku is running, the module is installed through it;
-otherwise ExtYomi opens this APK in the browser so you can confirm the install manually. yt-dlp
-updates itself from the extension service when the installed binary is missing or older than
-30 days.
+Then install **URL Module** from the Extensions list. ExtYomi uses the normal extension
+installer, so the Android package installer asks for confirmation. Version 14.1.6 is signed
+with the new ExtYomi Preview key: uninstall any 14.1.5 or older copy first (different
+signature). yt-dlp updates itself from the extension service when the installed binary is
+missing or older than 30 days.
 
 ## Manual download
 
 The universal APK is available at
-[`apk/url-module-14.1.5.apk`](./apk/url-module-14.1.5.apk). It is signed with the ExtYomi
+[`apk/url-module-14.1.6.apk`](./apk/url-module-14.1.6.apk). It is signed with the ExtYomi
 Preview key; the matching fingerprint is in [`repo.json`](./repo.json).
 
 ## Source
