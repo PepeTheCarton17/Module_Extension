@@ -14,6 +14,7 @@ The full license text is in LICENSE.
 Third-party components used by the extension APK:
 
 - yt-dlp - Unlicense - https://github.com/yt-dlp/yt-dlp
+- gallery-dl - GPL-2.0 - https://github.com/mikf/gallery-dl
 - youtubedl-android - GPL-3.0 - https://github.com/yausername/youtubedl-android
 - Python - PSF-2.0 - https://www.python.org/
 
