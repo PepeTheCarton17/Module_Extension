@@ -1,3 +1,7 @@
 # Android APKs must never be line-ending normalized.
 *.apk binary
 *.aab binary
+
+# Protobuf repository index and icons
+*.pb binary
+*.png binary
