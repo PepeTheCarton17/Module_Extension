@@ -4,7 +4,7 @@ Optional URL resolver extension for
 [ExtYomi Preview](https://github.com/PepeTheCarton17/ExtYomi_Extension_Player-Preview).
 
 [Add repository](https://intradeus.github.io/http-protocol-redirector/?r=aniyomi://add-repo?url=https://raw.githubusercontent.com/PepeTheCarton17/Module_Extension/main) ·
-[Download APK](https://github.com/PepeTheCarton17/ExtYomi_Extension_Player-Preview/releases/download/resolver-v14.6.0/extyomi-resolver-universal-release.apk) ·
+[Download APK](https://github.com/PepeTheCarton17/ExtYomi_Extension_Player-Preview/releases/download/resolver-v14.7.0/extyomi-resolver-universal-release.apk) ·
 [Source](https://github.com/PepeTheCarton17/ExtYomi_Extension_Player-Preview/tree/main/resolver)
 
 ## What is this?
@@ -17,7 +17,7 @@ with the syndication API and uses public embed metadata for age-restricted or im
 including when downloading sensitive/age-restricted video posts.
 
 - Package: `com.pepethecarton17.extyomi.resolver`
-- Version: `14.6.0` (extension lib 14)
+- Version: `14.7.0` (extension lib 14)
 - Runtime: yt-dlp + gallery-dl + FFmpeg + Python
 - ExtYomi stays Apache-2.0; this extension is GPL-3.0.
 
@@ -30,14 +30,15 @@ https://raw.githubusercontent.com/PepeTheCarton17/Module_Extension/main
 ```
 
 Then install **URL Module** from the Extensions list. ExtYomi uses the normal extension
-installer, so the Android package installer asks for confirmation. Version 14.6.0 keeps the
-signature of 14.1.6, so it updates in place. yt-dlp updates itself from the extension service
-when the installed binary is missing or older than 30 days.
+installer, so the Android package installer asks for confirmation. Version 14.7.0 is signed with
+the new ExtYomi Preview key (0.4.1+); uninstall the previous URL Module build before installing
+14.7.0 if you come from an older Preview. yt-dlp updates itself from the extension service when
+the installed binary is missing or older than 30 days.
 
 ## Manual download
 
 The universal APK is attached to the
-[resolver-v14.6.0 release](https://github.com/PepeTheCarton17/ExtYomi_Extension_Player-Preview/releases/download/resolver-v14.6.0/extyomi-resolver-universal-release.apk)
+[resolver-v14.7.0 release](https://github.com/PepeTheCarton17/ExtYomi_Extension_Player-Preview/releases/download/resolver-v14.7.0/extyomi-resolver-universal-release.apk)
 (the APK is larger than GitHub's 100 MB per-file limit for repository contents). It is signed
 with the ExtYomi Preview key; the matching fingerprint is in [`repo.json`](./repo.json).
 
