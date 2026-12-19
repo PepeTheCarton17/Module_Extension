@@ -23,7 +23,10 @@ including when downloading sensitive/age-restricted video posts.
 
 ## Add the repository
 
-In ExtYomi: **Browse → Extensions → Repositories → Add** and paste:
+In ExtYomi: **Browse > Extensions > Anime extensions > Repositories > Add** and paste
+(Anime repositories, not manga or novel ones). You can also open **More > Play URL**, paste any
+URL and press **Abrir Extensiones**: ExtYomi adds this repository automatically and opens the
+Anime extensions list, where **URL Module** appears under the **All** language.
 
 ```text
 https://raw.githubusercontent.com/PepeTheCarton17/Module_Extension/main
