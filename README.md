@@ -4,7 +4,6 @@ Optional URL resolver extension for
 [ExtYomi Preview](https://github.com/PepeTheCarton17/ExtYomi_Extension_Player-Preview).
 
 [Add repository](https://intradeus.github.io/http-protocol-redirector/?r=aniyomi://add-repo?url=https://raw.githubusercontent.com/PepeTheCarton17/Module_Extension/main) ·
-[Download APK](https://github.com/PepeTheCarton17/ExtYomi_Extension_Player-Preview/releases/download/resolver-v14.7.0/extyomi-resolver-universal-release.apk) ·
 [Source](https://github.com/PepeTheCarton17/ExtYomi_Extension_Player-Preview/tree/main/resolver)
 
 ## What is this?
@@ -12,13 +11,12 @@ Optional URL resolver extension for
 `URL Module` is the optional GPL-3.0 extension behind ExtYomi's generic URL playback. It
 resolves page links with **yt-dlp** and **gallery-dl**, returns a playable media URL, a playlist
 of videos or a gallery with images, videos and optional music to ExtYomi, and downloads resolved
-videos with its own bundled **FFmpeg** (no YTDLnis required). For X/Twitter links it also retries
-with the syndication API and uses public embed metadata for age-restricted or image+video posts,
-including when downloading sensitive/age-restricted video posts.
+videos with its own bundled **FFmpeg**.
 
 - Package: `com.pepethecarton17.extyomi.resolver`
-- Version: `14.7.0` (extension lib 14)
+- Version: `14.8.0` (extension lib 14)
 - Runtime: yt-dlp + gallery-dl + FFmpeg + Python
+- Normal anime extension: no launcher icon or standalone screen
 - ExtYomi stays Apache-2.0; this extension is GPL-3.0.
 
 ## Add the repository
@@ -33,15 +31,16 @@ https://raw.githubusercontent.com/PepeTheCarton17/Module_Extension/main
 ```
 
 Then install **URL Module** from the Extensions list. ExtYomi uses the normal extension
-installer, so the Android package installer asks for confirmation. Version 14.7.0 is signed with
-the new ExtYomi Preview key (0.4.1+); uninstall the previous URL Module build before installing
-14.7.0 if you come from an older Preview. yt-dlp updates itself from the extension service when
-the installed binary is missing or older than 30 days.
+installer, so it installs and updates like any other anime extension. Version 14.8.0 is signed
+with the ExtYomi Preview key (0.4.1+); if you come from an older Preview with a differently
+signed URL Module installed, uninstall that old build once before installing 14.8.0. yt-dlp
+updates itself from the extension service when the installed binary is missing or older than
+30 days.
 
 ## Manual download
 
 The universal APK is attached to the
-[resolver-v14.7.0 release](https://github.com/PepeTheCarton17/ExtYomi_Extension_Player-Preview/releases/download/resolver-v14.7.0/extyomi-resolver-universal-release.apk)
+[resolver-v14.8.0 release](https://github.com/PepeTheCarton17/ExtYomi_Extension_Player-Preview/releases/download/resolver-v14.8.0/extyomi-resolver-universal-release.apk)
 (the APK is larger than GitHub's 100 MB per-file limit for repository contents). It is signed
 with the ExtYomi Preview key; the matching fingerprint is in [`repo.json`](./repo.json).
 
