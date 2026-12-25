@@ -14,7 +14,7 @@ of videos or a gallery with images, videos and optional music to ExtYomi, and do
 videos with its own bundled **FFmpeg**.
 
 - Package: `com.pepethecarton17.extyomi.resolver`
-- Version: `14.8.0` (extension lib 14)
+- Version: `14.8.1` (extension lib 14)
 - Runtime: yt-dlp + gallery-dl + FFmpeg + Python
 - Normal anime extension: no launcher icon or standalone screen
 - ExtYomi stays Apache-2.0; this extension is GPL-3.0.
@@ -31,16 +31,16 @@ https://raw.githubusercontent.com/PepeTheCarton17/Module_Extension/main
 ```
 
 Then install **URL Module** from the Extensions list. ExtYomi uses the normal extension
-installer, so it installs and updates like any other anime extension. Version 14.8.0 is signed
+installer, so it installs and updates like any other anime extension. Version 14.8.1 is signed
 with the ExtYomi Preview key (0.4.1+); if you come from an older Preview with a differently
-signed URL Module installed, uninstall that old build once before installing 14.8.0. yt-dlp
+signed URL Module installed, uninstall that old build once before installing 14.8.1. yt-dlp
 updates itself from the extension service when the installed binary is missing or older than
 30 days.
 
 ## Manual download
 
 The universal APK is attached to the
-[resolver-v14.8.0 release](https://github.com/PepeTheCarton17/ExtYomi_Extension_Player-Preview/releases/download/resolver-v14.8.0/extyomi-resolver-universal-release.apk)
+[resolver-v14.8.1 release](https://github.com/PepeTheCarton17/ExtYomi_Extension_Player-Preview/releases/download/resolver-v14.8.1/extyomi-resolver-universal-release.apk)
 (the APK is larger than GitHub's 100 MB per-file limit for repository contents). It is signed
 with the ExtYomi Preview key; the matching fingerprint is in [`repo.json`](./repo.json).
 
